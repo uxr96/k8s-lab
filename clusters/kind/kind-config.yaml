@@ -1,0 +1,12 @@
+# The local lab cluster, as code.
+# This is kind's own config format (not a Kubernetes resource), so CI's
+# kubeconform step only checks apps/, not this file.
+#
+# It matches the cluster created on 2026-11-28 with kind's defaults:
+# one node acting as both control plane and worker, named "kind".
+# Change it in a PR, then recreate the cluster from it.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: kind
+nodes:
+  - role: control-plane

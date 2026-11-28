@@ -1,0 +1,14 @@
+# Store and check out text files with LF endings, even on Windows.
+# Manifests and scripts run inside Linux containers, where CRLF breaks
+# shell scripts ("/bin/sh^M: bad interpreter") and causes noisy diffs.
+* text=auto eol=lf
+
+# Windows-only scripts keep CRLF.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files: never touch line endings, never diff as text.
+*.png binary
+*.jpg binary
+*.tgz binary

@@ -1,0 +1,14 @@
+# Who must review changes to which paths. Later rules override earlier ones.
+#
+# In a company these would be teams, e.g. @acme/platform-team; teams need a
+# GitHub organization, so this solo lab uses one user for every role.
+
+*                   @uxr96
+
+# Platform team: cluster definitions and repo/CI plumbing.
+/clusters/          @uxr96
+/.github/           @uxr96
+
+# App teams: each app folder would get its own team, e.g.
+# /apps/payments/   @acme/payments-team
+/apps/              @uxr96

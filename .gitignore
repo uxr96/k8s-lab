@@ -1,0 +1,37 @@
+# --- Cluster credentials: NEVER commit ---
+kubeconfig
+*.kubeconfig
+kubeconfig*.yaml
+.kube/
+
+# --- Secrets and key material ---
+.env
+.env.*
+!.env.example
+secrets/
+*.secret.yaml
+*.secret.yml
+*.key
+*.pem
+*.p12
+*.pfx
+
+# --- Helm ---
+# Packaged charts and pulled dependencies are build output; Chart.lock is kept.
+*.tgz
+charts/*/charts/
+
+# --- Python (Lessons 10 and 12) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Editors / OS ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
